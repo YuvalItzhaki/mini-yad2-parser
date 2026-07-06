@@ -56,11 +56,27 @@ so both files always contain the same records.
 
 Requires **Python 3.11+**.
 
-```bash
-# 1. Install dependencies
-pip install -r requirements.txt
+### Setup
 
-# 2. Run
+Create an isolated virtual environment and install the dependencies:
+
+```bash
+# 1. Create & activate a virtual environment
+python3.11 -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+
+# 2. Install dependencies
+pip install -r requirements.txt
+```
+
+> The project also ships a `.python-version` file, so if you use
+> [pyenv](https://github.com/pyenv/pyenv) the correct interpreter (3.11.8) is
+> selected automatically. When you are finished, run `deactivate` to leave the
+> virtual environment.
+
+### Run
+
+```bash
 python parser.py --url "https://www.yad2.co.il/realestate/forsale/tel-aviv-area"
 ```
 
