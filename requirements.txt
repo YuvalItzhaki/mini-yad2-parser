@@ -1,0 +1,6 @@
+# Runtime dependencies
+curl_cffi>=0.7,<1.0        # HTTP client with real browser TLS fingerprints
+beautifulsoup4>=4.12,<5.0  # HTML fallback parsing
+
+# Development / testing
+pytest>=8.0

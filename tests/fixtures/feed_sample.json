@@ -1,0 +1,148 @@
+{
+  "data": {
+    "private": [
+      {
+        "address": {
+          "region": {
+            "text": "תל אביב והסביבה",
+            "id": 3
+          },
+          "city": {
+            "text": "תל אביב יפו"
+          },
+          "area": {
+            "text": "אזור תל אביב יפו"
+          },
+          "neighborhood": {
+            "text": "הצפון החדש - צפון"
+          },
+          "street": {
+            "text": "בני משה"
+          },
+          "house": {
+            "number": 4,
+            "floor": 4
+          },
+          "coords": {
+            "lon": 34.791046,
+            "lat": 32.092085
+          }
+        },
+        "subcategoryId": 1,
+        "categoryId": 2,
+        "adType": "private",
+        "price": 8200000,
+        "token": "taiush3j",
+        "additionalDetails": {
+          "property": {
+            "text": "דירה"
+          },
+          "roomsCount": 5,
+          "squareMeter": 141,
+          "propertyCondition": {
+            "id": 1
+          }
+        },
+        "metaData": {
+          "coverImage": "https://img.yad2.co.il/Pic/202605/06/2_1/o/y2_1pa_010037_20260506120714.jpeg",
+          "images": [
+            "https://img.yad2.co.il/Pic/202605/06/2_1/o/y2_1pa_010037_20260506120714.jpeg",
+            "https://img.yad2.co.il/Pic/202605/06/2_1/o/y2_1pa_010585_20260506120715.jpeg"
+          ]
+        },
+        "tags": [
+          {
+            "name": "חדש מקבלן",
+            "id": 900,
+            "priority": 1
+          },
+          {
+            "name": "חניה",
+            "id": 903,
+            "priority": 1
+          },
+          {
+            "name": "ממ\"ד",
+            "id": 909,
+            "priority": 1
+          }
+        ],
+        "orderId": 56903382,
+        "priority": 3
+      },
+      {
+        "address": {
+          "region": {
+            "text": "תל אביב והסביבה",
+            "id": 3
+          },
+          "city": {
+            "text": "גבעתיים"
+          },
+          "area": {
+            "text": "אזור רמת גן וגבעתיים"
+          },
+          "neighborhood": {
+            "text": "בורוכוב"
+          },
+          "house": {
+            "number": 39
+          },
+          "coords": {
+            "lon": 34.80784,
+            "lat": 32.078896
+          }
+        },
+        "subcategoryId": 1,
+        "categoryId": 2,
+        "adType": "private",
+        "price": 4300000,
+        "token": "zin1atvc",
+        "additionalDetails": {
+          "property": {
+            "text": "דירה"
+          },
+          "roomsCount": 4,
+          "propertyCondition": {
+            "id": 3
+          }
+        },
+        "metaData": {
+          "images": [
+            "https://img.yad2.co.il/Pic/202606/29/2_1/o/y2_1pa_010945_20260629161010.jpeg",
+            "https://img.yad2.co.il/Pic/202606/29/2_1/o/y2_1pa_010043_20260629160928.jpeg",
+            "https://img.yad2.co.il/Pic/202606/29/2_1/o/y2_1pa_010446_20260629161037.jpeg",
+            "https://img.yad2.co.il/Pic/202606/29/2_1/o/y2_1pa_010809_20260629161141.jpeg",
+            "https://img.yad2.co.il/Pic/202606/29/2_1/o/y2_1pa_010759_20260629161153.jpeg",
+            "https://img.yad2.co.il/Pic/202606/29/2_1/o/y2_1pa_010007_20260629161335.jpeg"
+          ],
+          "squareMeterBuild": 100
+        },
+        "tags": [
+          {
+            "name": "חניה",
+            "id": 903,
+            "priority": 1
+          },
+          {
+            "name": "4 כיווני אוויר",
+            "id": 908,
+            "priority": 1
+          },
+          {
+            "name": "ממ\"ד",
+            "id": 909,
+            "priority": 1
+          }
+        ],
+        "orderId": 57155935,
+        "priority": 3
+      }
+    ],
+    "agency": [],
+    "pagination": {
+      "currentPage": 1
+    }
+  },
+  "message": ""
+}
